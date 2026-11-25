@@ -107,7 +107,7 @@
       cssVar: '--v-amfam',
       color: '#86eaa3',
       url: 'https://www.mlb.com/brewers/schedule',
-      icon: 'marks/venues/mlb.com.png',
+      icon: 'marks/venues/brewers.png',
       tm: { id: 'KovZpZA1FlkA', match: 'american family field', fallbackUrl: 'https://www.mlb.com/brewers/schedule', exclude: /parking|(?:ballpark|stadium|field) tours?/i }, // anchored to the ballpark's own tours, not every "… Tour" concert (2026-10-27)
       alias: /american family field|miller park/i,
     },
