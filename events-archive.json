@@ -2676,6 +2676,127 @@
    "time": "21:00",
    "url": "https://www.therave.com/concert_details.asp?id=8448",
    "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-27",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-27-2026/event/070065152270219D",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-19T21:18:26.049Z",
+    "from": 113.29
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-27",
+   "time": "13:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-27",
+   "time": "16:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-27-2026/event/07006515226C2198",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T00:58:26.853Z",
+    "from": 78.71
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Broadway Bites - Pre Show Dining",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/broadway-bites-pre-show-dining-milwaukee-wisconsin-11-27-2026/event/0700652FBB4F419B",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T00:58:31.839Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Rave",
+   "title": "Durango Fest",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8360",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "The R&B Cadets",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-rb-cadets-shank-hall-tickets/14273584",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:28.820Z",
+    "from": 30.37
+   }
+  },
+  {
+   "venue": "The Rave",
+   "title": "Love In The Club",
+   "date": "2026-11-27",
+   "time": "20:30",
+   "url": "https://www.therave.com/concert_details.asp?id=8467",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "All Your Friends - The Indie Party",
+   "date": "2026-11-27",
+   "time": "20:30",
+   "url": "https://xrayarcade.com/calendar/2026/11/27/allyourfriends",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "NBA Youngboy Night",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8501",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Seth David",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/seth-david-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Venus Two Year Anniversary Party: r3algrl • mya • khali melon",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/venus-two-year-anniversary-party-r3algrl-mya-khali-melon/",
+   "type": "concert"
   }
  ]
 }
