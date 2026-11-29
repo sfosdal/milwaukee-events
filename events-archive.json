@@ -2797,6 +2797,183 @@
    "time": "22:00",
    "url": "https://www.cactusclubmilwaukee.com/events/venus-two-year-anniversary-party-r3algrl-mya-khali-melon/",
    "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "A Celebration of Tom Petty Featuring: The Driveway Thriftdwellers",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/celebration-of-tom-petty-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Sixteen Candles",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/sixteen-candles-nov-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "The R&B Cadets",
+   "date": "2026-11-28",
+   "time": "12:00:00",
+   "url": "https://www.ticketweb.com/event/the-rb-cadets-shank-hall-tickets/14273594",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:47.049Z",
+    "from": 30.37
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-28-2026/event/07006515227A21B0",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:22:15.324Z",
+    "from": 118.06
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Broadway Bites - Pre Show Dining",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/broadway-bites-pre-show-dining-milwaukee-wisconsin-11-28-2026/event/0700652FBB53419F",
+   "tickets": {
+    "box": 61,
+    "resale": 0,
+    "checked": "2026-11-25T00:22:17.573Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-28",
+   "time": "17:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Chase Petra / Jer / Leisure Hour / Trophy Wife",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/28/chasepetra",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Rockford IceHogs",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-rockford-icehogs-milwaukee-wisconsin-11-28-2026/event/07006515F891E129",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:22:37.616Z",
+    "from": 23.3
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "AJ (Ep Release) • Jaff Graffner • pspsps • DJ Rooney",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/aj-ep-release-jaff-graffner-pspsps-dj-rooney/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Oklahoma City Thunder",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-oklahoma-city-thunder-milwaukee-wisconsin-11-28-2026/event/07006507EAD5DB69",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:22:57.808Z",
+    "from": 21
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Broadway Bites - Pre Show Dining",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/broadway-bites-pre-show-dining-milwaukee-wisconsin-11-28-2026/event/0700652FBB5641A2",
+   "tickets": {
+    "box": 36,
+    "resale": 0,
+    "checked": "2026-11-25T00:22:59.937Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-28-2026/event/07006515227521A7",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rave",
+   "title": "bleood",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8432",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "The Last Waltz: 50th Anniversary Tribute",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-last-waltz-50th-anniversary-shank-hall-tickets/15044173",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:48.780Z",
+    "from": 24.96
+   }
+  },
+  {
+   "venue": "Vivarium",
+   "title": "A Celebration of Tom Petty",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/events/detail/celebration-of-tom-petty-2026",
+   "type": "concert"
   }
  ]
 }
