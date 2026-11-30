@@ -2974,6 +2974,84 @@
    "time": "20:00:00",
    "url": "https://www.pabsttheatergroup.com/events/detail/celebration-of-tom-petty-2026",
    "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Gauri B: Years In The Breaking",
+   "date": "2026-11-29",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/gauri-b-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-29",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-29-2026/event/07006515228621BE",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:33:04.207Z",
+    "from": 65.59
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-29",
+   "time": "13:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "3rd Annual Milk-Waukee Film Festival",
+   "date": "2026-11-29",
+   "time": "14:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/3rd-annual-milk-waukee-film-festival/",
+   "type": "concert"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-29",
+   "time": "16:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Milk-Waukee Film Festival Encore Screening",
+   "date": "2026-11-29",
+   "time": "17:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/milk-waukee-film-festival-encore-screening/",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "The Sound of Music (Touring)",
+   "date": "2026-11-29",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/the-sound-of-music-touring-milwaukee-wisconsin-11-29-2026/event/07006515228021B6",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:33:24.240Z",
+    "from": 101.36
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Canceled! Modele / System Sect / Genau",
+   "date": "2026-11-29",
+   "time": "19:00",
+   "url": "https://xrayarcade.com/calendar/2026/11/29/modele",
+   "type": "concert"
   }
  ]
 }
