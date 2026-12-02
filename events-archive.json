@@ -3081,6 +3081,49 @@
    "time": "20:00",
    "url": "https://xrayarcade.com/calendar/2026/11/30/ayeshavoodoofivenightsatfreddys",
    "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. Wagner Seahawks Men's Basketball",
+   "date": "2026-12-01",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-12-01-2026/event/0700653435659327",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   },
+   "tickets": {
+    "box": 806,
+    "resale": 1475,
+    "checked": "2026-12-02T00:32:16.742Z",
+    "from": 26
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Texas Stars",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-texas-stars-milwaukee-wisconsin-12-01-2026/event/07006515F896E131",
+   "type": "sports",
+   "tickets": {
+    "box": 4277,
+    "resale": 32,
+    "checked": "2026-12-02T00:32:19.717Z",
+    "from": 21
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "R&B Tuesday",
+   "date": "2026-12-01",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/rb-tuesday/",
+   "type": "concert"
   }
  ]
 }
