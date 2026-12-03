@@ -3124,6 +3124,53 @@
    "time": "21:00",
    "url": "https://themiramartheatre.com/event/rb-tuesday/",
    "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-02",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Wisconsin Herd vs. Cleveland Charge",
+   "date": "2026-12-02",
+   "time": "11:30:00",
+   "url": "https://www.ticketmaster.com/wisconsin-herd-vs-cleveland-charge-milwaukee-wisconsin-12-02-2026/event/07006530EFFA8B0B",
+   "type": "sports"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. New York Knicks",
+   "date": "2026-12-02",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-new-york-knicks-milwaukee-wisconsin-12-02-2026/event/07006507EAE1DB84",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T00:40:20.069Z",
+    "from": 16
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Jared James Nichols",
+   "date": "2026-12-02",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/jared-james-nichols-shank-hall-tickets/15043863",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-06T01:14:21.577Z"
   }
  ]
 }
