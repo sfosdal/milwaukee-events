@@ -3171,6 +3171,74 @@
    "type": "concert",
    "status": "cancelled",
    "statusSince": "2026-11-06T01:14:21.577Z"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Lessons / The Feat / Long Square / Denude",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/03/lessons",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "GWAR",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8317",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Arlen • Abby Webster ∙ April Dejon",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/arlen-abby-webster/",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Panthers Men's Basketball vs. Wright State Raiders Mens Basketball",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-panthers-mens-basketball-vs-wright-milwaukee-wisconsin-12-03-2026/event/07006537C58B5A7A",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "The Rave",
+   "title": "Matisyahu",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8439",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "The Wildwoods",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/venues/vivarium"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "OnWhat?! [Thursdays]",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "url": "https://themiramartheatre.com/event/onwhat-thursdays-8/",
+   "type": "concert"
   }
  ]
 }
