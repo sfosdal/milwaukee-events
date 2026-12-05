@@ -3239,6 +3239,78 @@
    "time": "22:00",
    "url": "https://themiramartheatre.com/event/onwhat-thursdays-8/",
    "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Excision",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.therave.com/concert_details.asp?id=8423",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "The Big Wu & Modern Joey",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/the-big-wu-modern-joey-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Surefire / Torment / Dead7 / How it Ends / Moral Grey",
+   "date": "2026-12-04",
+   "time": "17:30",
+   "url": "https://xrayarcade.com/calendar/2026/12/04/surefire",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Colin Bracewell • Floryence • Tsuchi",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/colin-bracewell-floryence/",
+   "type": "concert"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Bryce Alakai",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8456",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Davina and the Vagabonds",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/davina-and-the-vagabonds-shank-hall-tickets/15043703",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Kyle Watson - Ages 18+",
+   "date": "2026-12-04",
+   "time": "21:00:00",
+   "url": "https://www.themiramartheatre.com/",
+   "type": "concert"
   }
  ]
 }
