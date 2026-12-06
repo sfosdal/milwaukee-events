@@ -3319,6 +3319,153 @@
    "time": "21:00:00",
    "url": "https://www.themiramartheatre.com/",
    "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Excision",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.therave.com/concert_details.asp?id=8424",
+   "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Willy Porter & The Humans In A Room Quartet",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/willy-porter-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Punk Rock Saves X-Mas",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/05/punkrocksavesxmas",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. University of Wisconsin Badgers Mens Basketball",
+   "date": "2026-12-05",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-12-05-2026/event/07006534DDA35413",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBCSN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:20:56.138Z",
+    "from": 44.46
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Sisters Christmas Catechism",
+   "date": "2026-12-05",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/sisters-christmas-catechism-milwaukee-wisconsin-12-05-2026/event/070064F6CDBF6EB1",
+   "type": "arts",
+   "status": "cancelled",
+   "statusSince": "2026-11-10T18:43:12.659Z"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-05",
+   "time": "17:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Sold Out! Trsh / Adjust the Sails / Dear Maryanne / Dear Cincinnati",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/05/trsh",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Manitoba Moose",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-manitoba-moose-milwaukee-wisconsin-12-05-2026/event/07006515F89BE13B",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:21:36.298Z",
+    "from": 26.8
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Mike Cooley (of Drive-By Truckers)",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/mike-cooley-of-drive-by-truckers/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "TRSH",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://xrayarcade.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-05-2026/event/070064D7DB1D7160",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Harry Potter and the Chamber Of Secrets in Concert w/ Milwaukee Symphony Orchestra",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Anthony Gomes",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/anthony-gomes-shank-hall-tickets/14254464",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T01:45:18.253Z",
+    "from": 40.93
+   }
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Slayground MKE Presents: APRÈS-SKI",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/apres-ski/",
+   "type": "concert"
   }
  ]
 }
