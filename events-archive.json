@@ -3466,6 +3466,94 @@
    "time": "21:00",
    "url": "https://themiramartheatre.com/event/apres-ski/",
    "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "WMSE 12th Annual Big Band Grandstand Gala and Silent Auction",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/wmse-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Namaste at the X-Ray: Metal Yoga",
+   "date": "2026-12-06",
+   "time": "10:30",
+   "url": "https://xrayarcade.com/calendar/2026/12/06/yoga",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-06-2026/event/070064D7DB227169",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Harry Potter and the Chamber Of Secrets in Concert w/ Milwaukee Symphony Orchestra",
+   "date": "2026-12-06",
+   "time": "14:30:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Mannheim Steamroller",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-06",
+   "time": "16:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "I am the Avalanche / Matt Embree / Bad Luck",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/12/06/iamtheavalance",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Genre is Death • The Art Gray Noizz Quintet • Primitive Broadcast Service • Exitstatements",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/genre-is-death-the-art-gray-noize-quintet-primitive-broadcast-system-exitstatements/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "aurorawave",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8463",
+   "type": "concert"
   }
  ]
 }
