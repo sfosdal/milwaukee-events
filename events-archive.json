@@ -3554,6 +3554,22 @@
    "time": "20:00",
    "url": "https://www.therave.com/concert_details.asp?id=8463",
    "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Reflection of Flesh / Scroll / Armored Laceration / Mazoku",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/07/reflectionofflesh",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "JEFF the Brotherhood • Sex Scenes • No Motel",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/jeff-the-brotherhood/",
+   "type": "concert"
   }
  ]
 }
