@@ -3602,6 +3602,74 @@
    "time": "21:00",
    "url": "https://themiramartheatre.com/event/rb-tuesday/",
    "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-09",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "WEDMKE",
+   "date": "2026-12-09",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/wedmke-dec-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Laura Jane Grace",
+   "date": "2026-12-09",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/laura-jane-grace-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Boy Hero / Socially Suspect / Adult Book Club / Othertones",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/09/boyhero",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Cozy Winter Psych Fest: Shadeseeker • Milou Moon • SSAANN • Speedy Muffler",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/cozy-winter-psych-fest-shadeseeker-milou-moon-ssaann-speedy-muffler/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. University of New Hampshire Wildcats Men's Basketball",
+   "date": "2026-12-09",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-12-09-2026/event/070065343571932C",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:48:19.625Z",
+    "from": 10
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Love Actually in Concert",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
   }
  ]
 }
