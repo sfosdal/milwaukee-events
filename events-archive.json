@@ -3670,6 +3670,81 @@
    "time": "19:00:00",
    "url": "https://pabsttheater.org/",
    "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Scott H. Biram / Jayke Orvis / Dead Dead Swans / The Piss Poor Players",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/10/scotthbiram",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Bitch Creek Benefit Show with Ladybird & Forktail",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/bitch-creek-benefit-show-with-ladybird-forktail/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Toronto Raptors",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-toronto-raptors-milwaukee-wisconsin-12-10-2026/event/07006507EAE6DB8C",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:24:03.936Z",
+    "from": 15
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "11th Annual Black Nativity By Langston Hughes",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/11th-annual-black-nativity-by-langston-milwaukee-wisconsin-12-10-2026/event/0700653CB99963DB",
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "65 North Pickers",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/65-north-pickers-shank-hall-tickets/14355734",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:08:57.887Z",
+    "from": 19.3
+   }
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "OnWhat?! [Thursdays]",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "url": "https://themiramartheatre.com/event/onwhat-thursdays-9/",
+   "type": "concert"
   }
  ]
 }
