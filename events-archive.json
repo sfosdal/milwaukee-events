@@ -3745,6 +3745,127 @@
    "time": "22:00",
    "url": "https://themiramartheatre.com/event/onwhat-thursdays-9/",
    "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Earlybirds Club - 90s Night",
+   "date": "2026-12-11",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/earlybirds-club-dec-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Smoking Popes / Alligator Gun / Chapped Lips",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/11/smoking-popes",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Admirals vs. Rockford IceHogs",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-admirals-vs-rockford-icehogs-milwaukee-wisconsin-12-11-2026/event/07006515F8A0E142",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:40:24.304Z",
+    "from": 29.13
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-11-2026/event/0700657EC52958E9",
+   "tickets": {
+    "box": 50,
+    "resale": 0,
+    "checked": "2026-12-09T02:24:06.028Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-11-2026/event/070064D7DB277170",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "11th Annual Black Nativity By Langston Hughes",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/11th-annual-black-nativity-by-langston-milwaukee-wisconsin-12-11-2026/event/0700653CB99D63F7",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Perreoland",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8487",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Rush Tribute Project",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "The Reverend Peyton's Big Damn Band",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-reverend-peytons-big-damn-shank-hall-tickets/14997523",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:21.707Z",
+    "from": 24.96
+   }
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Mo Mami ∙ Mya ∙ Jayxz ∙ Madre Rosa",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/mo-mami-%e2%88%99-mya-%e2%88%99-jayx-%e2%88%99-madre-rosa/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Lumasi w/ Ferrofluid",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/lumasi-ferrofluid/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Lumasi: Nebula Tour",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.themiramartheatre.com/"
   }
  ]
 }
