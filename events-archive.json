@@ -3866,6 +3866,215 @@
    "date": "2026-12-11",
    "time": "21:00:00",
    "url": "https://www.themiramartheatre.com/"
+  },
+  {
+   "venue": "Wisconsin State Fair Park",
+   "title": "Milwaukee Hmong New Year",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.facebook.com/Mkehmoobnewyear/",
+   "type": "community"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Sam Jay",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/sam-jay-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Haunted Holidays 2026 - December 12",
+   "date": "2026-12-12",
+   "time": "13:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8480",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Panthers Men's Basketball vs. UIC Flames Men's Basketball",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-panthers-mens-basketball-vs-uic-milwaukee-wisconsin-12-12-2026/event/07006537C5905A80",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-12-2026/event/0700657EC52F58F1",
+   "tickets": {
+    "box": 45,
+    "resale": 0,
+    "checked": "2026-12-09T02:24:09.546Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-12-2026/event/070064D7DB31717C",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "11th Annual Black Nativity By Langston Hughes",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/11th-annual-black-nativity-by-langston-milwaukee-wisconsin-12-12-2026/event/0700653CB9A56404",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Ben Rector",
+   "date": "2026-12-12",
+   "time": "15:30:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-12",
+   "time": "17:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. Mississippi State University Bulldogs Men's Basketball",
+   "date": "2026-12-12",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-12-12-2026/event/0700653432219236",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "FS1"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:04:31.826Z",
+    "from": 13
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Alligator Gun / Smoking Popes / The Mighty Deerlick",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/12/alligator-gun",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Sold Out! @ Cactus Club: Endswell / Garden Home / In Shining Armour / Frantic Repair",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/12/12/endswell",
+   "type": "concert"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-12-12",
+   "time": "19:01:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Ben Rector Christmas Tour",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-12-2026/event/0700657EC53458F4",
+   "tickets": {
+    "box": 48,
+    "resale": 0,
+    "checked": "2026-12-09T02:24:11.738Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-12-2026/event/070064D7DB2C7178",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "11th Annual Black Nativity By Langston Hughes",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/11th-annual-black-nativity-by-langston-milwaukee-wisconsin-12-12-2026/event/0700653CB9A063FD",
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Think Floyd USA",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/think-floyd-usa-shank-hall-tickets/14902793",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:16:03.860Z",
+    "from": 30.37
+   }
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Sad Boy Saturday 105: Sad Holidaze",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/sad-boy-saturday-105-sad-holidaze/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "NOVAPALOOZA: Wor$t Birthday In America",
+   "date": "2026-12-12",
+   "time": "22:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/novapalooza-wort-birthday-in-america/",
+   "type": "concert"
   }
  ]
 }
