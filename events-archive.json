@@ -4075,6 +4075,100 @@
    "time": "22:30",
    "url": "https://www.cactusclubmilwaukee.com/events/novapalooza-wort-birthday-in-america/",
    "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "The Moth in Milwaukee GrandSLAM Championship",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/the-moth-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "The Rock and Roll Playhouse plays Music of Grateful Dead + More for Kids",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/rock-and-roll-playhouse-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Haunted Holidays 2026 - December 13",
+   "date": "2026-12-13",
+   "time": "13:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8481",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-13-2026/event/070064D7DB35718E",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "11th Annual Black Nativity By Langston Hughes",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/11th-annual-black-nativity-by-langston-milwaukee-wisconsin-12-13-2026/event/0700653CB9A8640B",
+   "type": "arts"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Wave vs. Baltimore Blast",
+   "date": "2026-12-13",
+   "time": "15:05:00",
+   "url": "https://www.ticketmaster.com/milwaukee-wave-vs-baltimore-blast-milwaukee-wisconsin-12-13-2026/event/07006555990A697B",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:30:41.747Z",
+    "from": 34.05
+   }
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-13",
+   "time": "16:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Koffin Kats / Voodoo Glow Skulls / 5 O'clock Charlie",
+   "date": "2026-12-13",
+   "time": "18:30",
+   "url": "https://xrayarcade.com/calendar/2026/12/13/koffinkats",
+   "type": "concert"
   }
  ]
 }
