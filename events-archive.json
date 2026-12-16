@@ -4177,6 +4177,46 @@
    "time": "18:00",
    "url": "https://xrayarcade.com/calendar/2026/12/14/filth",
    "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Meateater Live: The Christmas Tour",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/meateater-podcast-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Hosts / Already in Jail / Robbie Sender",
+   "date": "2026-12-15",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/15/hosts",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Ripley • Mystical Zenith • The Jesse Garwood Club",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/ripley-mystical-zenith-the-jesse-garwood-club/",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "R&B Tuesday",
+   "date": "2026-12-15",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/rb-tuesday/",
+   "type": "concert"
   }
  ]
 }
