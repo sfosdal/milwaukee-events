@@ -4217,6 +4217,52 @@
    "time": "21:00",
    "url": "https://themiramartheatre.com/event/rb-tuesday/",
    "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Yowk & Friends: 5pm to Nowhere • Andreas • Hans",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/yowk-friends-5pm-to-nowhere-andreas-hans/",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Chris Isaak",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Ayesha Voodoo Presents: The Hunger Games - Lip Sync Lollapalooza",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/16/hunger-games",
+   "type": "concert"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Delvon Lamarr Organ Trio",
+   "date": "2026-12-16",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/delvon-lamarr-organ-trio-shank-hall-tickets/14303954",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:33.066Z",
+    "from": 24.96
+   }
   }
  ]
 }
