@@ -4263,6 +4263,91 @@
     "checked": "2026-12-15T06:42:33.066Z",
     "from": 24.96
    }
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "MJI Holiday Big Band Concert",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.marcuscenter.org/event/mji-holiday-big-band-concert/",
+   "type": "arts"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "A Jazz Tribute to Sting",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/jazz-tribute-to-sting-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Milwaukee Jazz Institute Big Band Holiday Concert",
+   "date": "2026-12-17",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-jazz-institute-big-band-holiday-milwaukee-wisconsin-12-17-2026/event/07006563A35E40A3",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Blood Orchid / Panic Priest / Club Drugs / Blood / Memory Spector",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/17/blood-orchid",
+   "type": "concert"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Christmas with Chris Tomlin",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Milwaukee Jazz Institute Big Band Holiday Concert",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-jazz-institute-big-band-holiday-milwaukee-wisconsin-12-17-2026/event/07006563A3594091",
+   "type": "arts"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Gregg Allman: The Music of My Soul (Film)",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://pabsttheater.org"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "On The Lash - A Celtic Christmas",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/on-the-lash-shank-hall-tickets/14305314",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:15.798Z",
+    "from": 24.96
+   }
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "OnWhat?! [Thursdays]",
+   "date": "2026-12-17",
+   "time": "22:00",
+   "url": "https://themiramartheatre.com/event/onwhat-thursdays-10/",
+   "type": "concert"
   }
  ]
 }
