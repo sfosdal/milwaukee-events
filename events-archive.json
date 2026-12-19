@@ -4348,6 +4348,141 @@
    "time": "22:00",
    "url": "https://themiramartheatre.com/event/onwhat-thursdays-10/",
    "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Haunted Holidays 2026 - December 18",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8482",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Still Stayer / Quietkind / By The Thousands / These Fading Visions / Dead/Awake / Mubus",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/18/stillstayer",
+   "type": "concert"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "The Holiday Show – Lake Drive • Rematch • Hot Mess",
+   "date": "2026-12-18",
+   "time": "18:30",
+   "url": "https://www.cactusclubmilwaukee.com/events/the-holiday-show-lake-drive-rematch-hot-mess/",
+   "type": "concert"
+  },
+  {
+   "venue": "UW–Milwaukee Panther Arena",
+   "title": "Milwaukee Wave vs. St. Louis Ambush",
+   "date": "2026-12-18",
+   "time": "18:35:00",
+   "url": "https://www.ticketmaster.com/milwaukee-wave-vs-st-louis-ambush-milwaukee-wisconsin-12-18-2026/event/070065559910698D",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-13T00:30:07.962Z",
+    "from": 34.05
+   }
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Phoenix Suns",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-phoenix-suns-milwaukee-wisconsin-12-18-2026/event/07006507EAECDB99",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T08:08:37.498Z",
+    "from": 21.35
+   }
+  },
+  {
+   "venue": "Miller High Life Theatre",
+   "title": "Jerry Seinfeld",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.millerhighlifetheatre.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Riverside Theater",
+   "title": "Rene Vaca & That Mexican OT - Ages 18+",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://pabsttheater.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-18-2026/event/0700657EC53A58F6",
+   "tickets": {
+    "box": 46,
+    "resale": 0,
+    "checked": "2026-12-16T01:16:20.243Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-18-2026/event/070064D7DB3A7190",
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Pat McCurdy",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://shankhall.com/shows/673/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vivarium",
+   "title": "The Bad Plus",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/venues/vivarium",
+   "type": "concert"
+  },
+  {
+   "venue": "Miramar Theatre",
+   "title": "Communion ft. Drezo & One True God",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://themiramartheatre.com/event/drezo-one-true-god/",
+   "type": "concert"
   }
  ]
 }
