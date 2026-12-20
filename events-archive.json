@@ -4483,6 +4483,170 @@
    "time": "21:00",
    "url": "https://themiramartheatre.com/event/drezo-one-true-god/",
    "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Turner Hall Ballroom",
+   "title": "Bingo Loco presents Name That Song",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/bingo-loco-dec-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Punk Rock Rummage Sale - Vintage, Vinyl and More!",
+   "date": "2026-12-19",
+   "time": "11:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/19/punkrockrummage",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Haunted Holidays 2026 - December 19",
+   "date": "2026-12-19",
+   "time": "13:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8483",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-19-2026/event/0700657EC5405904",
+   "tickets": {
+    "box": 39,
+    "resale": 0,
+    "checked": "2026-12-16T01:16:22.425Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-19-2026/event/070064D7DB437196",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Sean Heely's Celtic Christmas",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/sean-heelys-celtic-christmas-milwaukee-wisconsin-12-19-2026/event/070064E1C7A052F0",
+   "type": "arts"
+  },
+  {
+   "venue": "Todd Wehr Theater",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-19",
+   "time": "17:00:00",
+   "url": "https://www.marcuscenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Marquette Golden Eagles Men's Basketball vs. Xavier Musketeers Men's Basketball",
+   "date": "2026-12-19",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/marquette-golden-eagles-mens-basketball-vs-milwaukee-wisconsin-12-19-2026/event/0700653432279239",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBCSN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T00:44:43.970Z",
+    "from": 16
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Edging / Sex Scenes / Star Jelly",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/19/edging",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-19-2026/event/0700657EC5465906",
+   "tickets": {
+    "box": 43,
+    "resale": 0,
+    "checked": "2026-12-16T01:16:25.324Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-19-2026/event/070064D7DB3E7193",
+   "type": "arts"
+  },
+  {
+   "venue": "Wilson Theater at Vogel Hall",
+   "title": "Sean Heely's Celtic Christmas",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/sean-heelys-celtic-christmas-milwaukee-wisconsin-12-19-2026/event/070064E1C7A452FC",
+   "type": "arts"
+  },
+  {
+   "venue": "Shank Hall",
+   "title": "Southbound - Allman Bros tribute",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/southbound-allman-bros-shank-hall-tickets/14305304",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:11:30.654Z",
+    "from": 19.3
+   }
+  },
+  {
+   "venue": "Vivarium",
+   "title": "Lil Mo Mozzarella",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.pabsttheatergroup.com/venues/vivarium",
+   "type": "arts"
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "Cyberglow: r3algrl ∙ Mya ∙ Gatorgirl ∙ Ricki",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/cyberglow-r3algrl-%e2%88%99-mya-%e2%88%99-gatorgirl-%e2%88%99-ricki/",
+   "type": "concert"
   }
  ]
 }
