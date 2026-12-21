@@ -4647,6 +4647,108 @@
    "time": "22:00",
    "url": "https://www.cactusclubmilwaukee.com/events/cyberglow-r3algrl-%e2%88%99-mya-%e2%88%99-gatorgirl-%e2%88%99-ricki/",
    "type": "concert"
+  },
+  {
+   "venue": "Pabst Theater",
+   "title": "A Christmas Carol",
+   "date": "2026-12-20",
+   "time": "",
+   "url": "https://www.pabsttheatergroup.com/events/detail/christmas-carol-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rave",
+   "title": "Haunted Holidays 2026 - December 20",
+   "date": "2026-12-20",
+   "time": "13:00",
+   "url": "https://www.therave.com/concert_details.asp?id=8484",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-20",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-20-2026/event/0700657EC54C590C",
+   "tickets": {
+    "box": 40,
+    "resale": 0,
+    "checked": "2026-12-16T01:16:27.887Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-20",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-20-2026/event/070064D7DB4C719F",
+   "type": "arts"
+  },
+  {
+   "venue": "X-Ray Arcade",
+   "title": "Mystical Zenith / Shadeseeker / Stone Theory / Ssaann",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "url": "https://xrayarcade.com/calendar/2026/12/20/mysticalzenith",
+   "type": "concert"
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Ballet Bites - Pre Show Dining",
+   "date": "2026-12-20",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/ballet-bites-pre-show-dining-milwaukee-wisconsin-12-20-2026/event/0700657EC5525912",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T22:18:36.657Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Uihlein Hall",
+   "title": "Milwaukee Ballet Presents: The Nutcracker",
+   "date": "2026-12-20",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/milwaukee-ballet-presents-the-nutcracker-milwaukee-wisconsin-12-20-2026/event/070064D7DB48719C",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:54:04.289Z",
+    "from": 119.25
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Cactus Club",
+   "title": "The Local Honeys ∙ Hemma",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "url": "https://www.cactusclubmilwaukee.com/events/the-local-honeys/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fiserv Forum",
+   "title": "Milwaukee Bucks vs. Golden State Warriors",
+   "date": "2026-12-20",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/milwaukee-bucks-vs-golden-state-warriors-milwaukee-wisconsin-12-20-2026/event/07006507EAF1DBA3",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:54:24.499Z",
+    "from": 28
+   },
+   "soldOut": true
   }
  ]
 }
